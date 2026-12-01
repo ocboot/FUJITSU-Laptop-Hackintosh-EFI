@@ -1,0 +1,49 @@
+{
+  "repo": "FUJITSU-Laptop-Hackintosh-EFI",
+  "org": "ocboot",
+  "platform": "Intel",
+  "device_type": "Laptop",
+  "display_name": "FUJITSU Laptop",
+  "description": "OpenCore 1.0.8 Hackintosh EFI configurations for FUJITSU Laptop (4 models) — https://ocboot.com",
+  "topics": [
+    "hackintosh",
+    "opencore",
+    "opencore-efi",
+    "efi",
+    "macos",
+    "ocboot",
+    "laptop",
+    "intel",
+    "fujitsu"
+  ],
+  "models": [
+    {
+      "rel": "笔记本/Intel/FUJITSU/LIFEBOOK U536",
+      "slug": "fujitsu-lifebook-u536-efi",
+      "title_en": "Fujitsu LIFEBOOK U536",
+      "folder": "Fujitsu-LIFEBOOK-U536",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/FUJITSU/LIFEBOOK U9310",
+      "slug": "fujitsu-lifebook-u9310-efi",
+      "title_en": "Fujitsu LIFEBOOK U9310",
+      "folder": "Fujitsu-LIFEBOOK-U9310",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/FUJITSU/LIFEBOOK U937",
+      "slug": "fujitsu-lifebook-u937-efi",
+      "title_en": "Fujitsu LIFEBOOK U937",
+      "folder": "Fujitsu-LIFEBOOK-U937",
+      "version": "1.0.8"
+    },
+    {
+      "rel": "笔记本/Intel/FUJITSU/LIFEBOOK U939",
+      "slug": "fujitsu-lifebook-u939-efi",
+      "title_en": "Fujitsu LIFEBOOK U939",
+      "folder": "Fujitsu-LIFEBOOK-U939",
+      "version": "1.0.8"
+    }
+  ]
+}
