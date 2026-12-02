@@ -17,10 +17,10 @@
 
 ## Supported Models
 
-- **Fujitsu LIFEBOOK U536** — [EFI Download](https://github.com/ocboot/FUJITSU-Laptop-Hackintosh-EFI/releases/download/latest/Fujitsu-LIFEBOOK-U536-EFI.7z) · [Details](https://ocboot.com/fujitsu-lifebook-u536-efi/)
-- **Fujitsu LIFEBOOK U9310** — [EFI Download](https://github.com/ocboot/FUJITSU-Laptop-Hackintosh-EFI/releases/download/latest/Fujitsu-LIFEBOOK-U9310-EFI.7z) · [Details](https://ocboot.com/fujitsu-lifebook-u9310-efi/)
-- **Fujitsu LIFEBOOK U937** — [EFI Download](https://github.com/ocboot/FUJITSU-Laptop-Hackintosh-EFI/releases/download/latest/Fujitsu-LIFEBOOK-U937-EFI.7z) · [Details](https://ocboot.com/fujitsu-lifebook-u937-efi/)
-- **Fujitsu LIFEBOOK U939** — [EFI Download](https://github.com/ocboot/FUJITSU-Laptop-Hackintosh-EFI/releases/download/latest/Fujitsu-LIFEBOOK-U939-EFI.7z) · [Details](https://ocboot.com/fujitsu-lifebook-u939-efi/)
+- **Fujitsu LIFEBOOK U536** — [EFI Download](https://github.com/ocboot/FUJITSU-Laptop-Hackintosh-EFI/releases/download/latest/Fujitsu-LIFEBOOK-U536-EFI.7z) · [Details](https://ocboot.com/fujitsu-lifebook-u536-hackintosh-efi/)
+- **Fujitsu LIFEBOOK U9310** — [EFI Download](https://github.com/ocboot/FUJITSU-Laptop-Hackintosh-EFI/releases/download/latest/Fujitsu-LIFEBOOK-U9310-EFI.7z) · [Details](https://ocboot.com/fujitsu-lifebook-u9310-hackintosh-efi/)
+- **Fujitsu LIFEBOOK U937** — [EFI Download](https://github.com/ocboot/FUJITSU-Laptop-Hackintosh-EFI/releases/download/latest/Fujitsu-LIFEBOOK-U937-EFI.7z) · [Details](https://ocboot.com/fujitsu-lifebook-u937-hackintosh-efi/)
+- **Fujitsu LIFEBOOK U939** — [EFI Download](https://github.com/ocboot/FUJITSU-Laptop-Hackintosh-EFI/releases/download/latest/Fujitsu-LIFEBOOK-U939-EFI.7z) · [Details](https://ocboot.com/fujitsu-lifebook-u939-hackintosh-efi/)
 
 ## Installation Guide
 
